@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Sitemap: https://mabatirolling-mills.netlify.app/sitemap.xml

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="#d8decb"/></pattern></defs>
+  <path fill="#edf0e5" d="M0 0h600v360H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v360H0z"/>
+  <path fill="#d6ddc8" stroke="#53654c" stroke-width="2" d="m145 210 196-117 114 65-196 117z"/>
+  <path fill="none" stroke="#53654c" stroke-width="2" d="m164 220 196-117m-177 128 196-117m-177 128 196-117m-177 128 196-117m-177 128 196-117"/>
+  <text x="300" y="317" fill="#53654c" font-family="sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">CATALOGUE ILLUSTRATION</text>
+</svg>
